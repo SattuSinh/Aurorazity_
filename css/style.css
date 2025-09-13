@@ -1,0 +1,29 @@
+.gradient-bg {
+    /* From charcoal to slate for a sleek, deep tone */
+    background: linear-gradient(135deg, #0d0d0d 0%, #2b2b2b 100%);
+}
+
+.property-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.property-card:hover {
+    transform: translateY(-5px);
+    /* Subtle platinum glow for a classy hover effect */
+    box-shadow: 0 20px 25px -5px rgba(191, 191, 191, 0.2);
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.admin-tab.active, .buyer-tab.active {
+    /* Metallic silver accent instead of purple */
+    border-color: #bfbfbf;
+    color: #bfbfbf;
+}
